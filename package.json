@@ -1,0 +1,15 @@
+{
+  "name": "bobs-runtime-firewall",
+  "version": "1.0.0",
+  "description": "Bob's Runtime Firewall - Hackathon Project",
+  "scripts": {
+    "start": "concurrently \"npm run firewall\" \"npm run dashboard\"",
+    "install:all": "npm install && cd target-app && npm install && cd ../firewall-server && npm install && cd ../dashboard && npm install",
+    "target": "cd target-app && npm start",
+    "firewall": "cd firewall-server && npm start",
+    "dashboard": "cd dashboard && npm run dev"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
